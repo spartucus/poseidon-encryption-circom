@@ -1,0 +1,26 @@
+{
+  "name": "poseidon-encryption-circom",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "circomlib": "2.0.5",
+    "ethers": "^6.16.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "circom_tester": "^0.0.24",
+    "circomlibjs": "^0.1.7",
+    "ffjavascript": "^0.3.1",
+    "jest": "^30.2.0",
+    "ts-jest": "^29.4.6",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
